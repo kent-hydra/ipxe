@@ -1,0 +1,5 @@
+#!ipxe
+ipmi lan
+ipmi tag
+
+shell
